@@ -1,0 +1,10 @@
+export const sampleTickets = [
+  { id: 'TKT-2849', customer: 'Maya Chen', initials: 'MC', email: 'maya.chen@email.com', subject: 'Charged twice for my monthly plan', category: 'Billing and Payments', priority: 'Critical', status: 'Open', date: 'Dec 24, 2026', avatarTone: 'avatar-lilac' },
+  { id: 'TKT-2848', customer: 'Oliver Grant', initials: 'OG', email: 'oliverg@northstar.io', subject: 'Can’t connect my team calendar', category: 'Technical Support', priority: 'High', status: 'In Progress', date: 'Dec 24, 2026', avatarTone: 'avatar-peach' },
+  { id: 'TKT-2847', customer: 'Aisha Patel', initials: 'AP', email: 'aisha.patel@email.com', subject: 'Request to update account email', category: 'Account and Login', priority: 'Medium', status: 'Open', date: 'Dec 23, 2026', avatarTone: 'avatar-mint' },
+  { id: 'TKT-2846', customer: 'Ethan Brooks', initials: 'EB', email: 'ethan@brooksdesign.co', subject: 'Feature request: custom report exports', category: 'Feature Request', priority: 'Low', status: 'Resolved', date: 'Dec 23, 2026', avatarTone: 'avatar-sky' },
+  { id: 'TKT-2845', customer: 'Sofia Andersson', initials: 'SA', email: 'sofia.a@email.com', subject: 'Unable to reset my password', category: 'Account and Login', priority: 'High', status: 'In Progress', date: 'Dec 22, 2026', avatarTone: 'avatar-rose' },
+  { id: 'TKT-2844', customer: 'Noah Williams', initials: 'NW', email: 'noah@littleoak.com', subject: 'Question about the annual plan', category: 'Billing and Payments', priority: 'Low', status: 'Resolved', date: 'Dec 22, 2026', avatarTone: 'avatar-lemon' },
+  { id: 'TKT-2843', customer: 'Priya Nair', initials: 'PN', email: 'priya.nair@email.com', subject: 'Dashboard shows outdated information', category: 'Technical Support', priority: 'Medium', status: 'Open', date: 'Dec 21, 2026', avatarTone: 'avatar-lilac' },
+  { id: 'TKT-2842', customer: 'Lucas Meyer', initials: 'LM', email: 'lucas@meier.studio', subject: 'Please close my workspace', category: 'Account and Login', priority: 'Low', status: 'Resolved', date: 'Dec 21, 2026', avatarTone: 'avatar-peach' },
+];
