@@ -4,16 +4,42 @@ Project setup for a React + Vite frontend and Node.js + Express backend.
 
 ## Run locally
 
+### 1. Install dependencies
+
 ```bash
 npm install
 npm install --prefix client
 npm install --prefix server
-npm run dev
 ```
 
-The frontend runs at http://127.0.0.1:5173 and the API runs at http://127.0.0.1:3000. Copy `.env.example` to the project-root `.env` and set `GROQ_API_KEY` there. The backend scripts load that file, and the key is read only by the backend.
+### 2. Configure the environment
 
-Ticket records are stored in `server/data/tickets.json`. The backend creates it on first use with the dashboard’s sample tickets, then keeps it across server restarts.
+Copy `.env.example` to the project-root `.env` and add your `GROQ_API_KEY`.
+
+The API key is accessed only by the backend.
+
+### 3. Start the application
+
+Open two terminal windows.
+
+**Terminal 1 – Backend**
+
+```bash
+npm run dev --prefix server
+```
+
+**Terminal 2 – Frontend**
+
+```bash
+npm run dev --prefix client
+```
+
+### 4. Open the application
+
+- Frontend: http://127.0.0.1:5173
+- Backend API: http://127.0.0.1:3000
+
+Demo Mode works without a Groq API key.
 
 ## API
 
